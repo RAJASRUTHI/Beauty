@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MakeHub Beauty</title>
+    <link rel="stylesheet" href="Beauty.css">
+</head>
+<body>
+
+<header>
+    <h1>MakeHub</h1>
+    <nav>
+    <a href="beauty.html">Home</a>
+    <a href="Product.html">Products</a>
+    <a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+    <div class="content">
+        <h2>Glow Your Beauty</h2>
+        <p>Discover premium cosmetics</p>
+        <button>Shop Now</button>
+    </div>
+</section>
+
+<section class="categories">
+    <h2>Categories</h2>
+
+    <input type="radio" name="category" id="makeupBtn">
+    <input type="radio" name="category" id="skincareBtn">
+    <input type="radio" name="category" id="haircareBtn">
+
+    <label for="makeupBtn" class="box">Makeup</label>
+    <label for="skincareBtn" class="box">Skincare</label>
+    <label for="haircareBtn" class="box">Haircare</label>
+
+    <div class="content">
+
+        <!-- MAKEUP -->
+        <div class="content-box makeup">
+            <h3>Makeup Products</h3>
+            <div class="products">
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa">
+                    <p>Lipstick</p>
+                    <h4>₹299</h4>
+                </div>
+
+                <div class="card">
+                    <img src="https://swissbeauty.in/cdn/shop/files/FOP3SWATCH.jpg?v=1748634780&width=340">
+                    <p>Foundation</p>
+                    <h4>₹499</h4>
+                </div>
+
+                <div class="card">
+                    <img src="https://images-cdn.ubuy.co.in/663dc1b2459b0b02e61e89f7-cosprof-liquid-eyeliner-stamp-waterproof.jpg">
+                    <p>Eyeliner</p>
+                    <h4>₹199</h4>
+                </div>
+
+                <div class="card">
+                    <img src="https://img.drz.lazcdn.com/static/pk/p/ef93062c279111120cec979b13b8c06d.png">
+                    <p>Blush</p>
+                    <h4>₹349</h4>
+                </div>
+
+                <div class="card">
+                    <img src="https://image.cdn.shpy.in/365412/mars-matte-on-compact-powder-02-beige-8g-applicato-1735996758107_SKU-10637_0.jpg?width=600&format=webp">
+                    <p>Compact Powder</p>
+                    <h4>₹399</h4>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- SKINCARE -->
+        <div class="content-box skincare">
+            <h3>Skincare Products</h3>
+            <div class="products">
+
+                <div class="card">
+                    <img src="https://images.mamaearth.in/catalog/product/t/e/tea_tree_new.jpg?format=auto&height=600">
+                    <p>Face Wash</p>
+                    <h4>₹249</h4>
+                </div>
+
+                <div class="card">
+                    <img src="https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cet/cet11700/y/63.jpg">
+                    <p>Moisturizer</p>
+                    <h4>₹399</h4>
+                </div>
+
+                <div class="card">
+                    <img src="https://www.drsheths.com/cdn/shop/files/8906148700449_3.jpg">
+                    <p>Sunscreen</p>
+                    <h4>₹499</h4>
+                </div>
+
+                <div class="card">
+                    <img src="https://innovist.com/cdn/shop/files/Brightening_Face_Serum_30ML.jpg">
+                    <p>Serum</p>
+                    <h4>₹599</h4>
+                </div>
+
+                <div class="card">
+                    <img src="https://m.media-amazon.com/images/I/61K1mIZ6EUL._AC_UF350,350_QL80_.jpg">
+                    <p>Night Cream</p>
+                    <h4>₹449</h4>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- HAIRCARE -->
+        <div class="content-box haircare">
+            <h3>Haircare Products</h3>
+            <div class="products">
+
+                <div class="card">
+                    <img src="https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hds/hds94959/y/24.jpgs">
+                    <p>Shampoo</p>
+                    <h4>₹299</h4>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.apollo247.in/pub/media/catalog/product/C/O/COS0227_1.jpg">
+                    <p>Conditioner</p>
+                    <h4>₹349</h4>
+                </div>
+
+                <div class="card">
+                    <img src="https://images-static.nykaa.com/media/catalog/product/7/f/7f508aa8901088155939_3.jpg">
+                    <p>Hair Oil</p>
+                    <h4>₹199</h4>
+                </div>
+
+                <div class="card">
+                    <img src="https://www.quickpantry.in/cdn/shop/files/streax-hair-serum-vitalised-with-walnut-oil-quick-pantry.jpg?v=1710580148">
+                    <p>Hair Serum</p>
+                    <h4>₹399</h4>
+                </div>
+
+                <div class="card">
+                    <img src="https://greenpharmacy.co.in/cdn/shop/files/Hydrating_Hair_Mask.jpg?v=1729315516&width=1946">
+                    <p>Hair Mask</p>
+                    <h4>₹499</h4>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="login">
+    <h2>Login / Register</h2>
+
+    <form>
+        <input type="text" placeholder="Enter your Name" required>
+        <input type="tel" placeholder="Enter your Phone Number" required>
+        <input type="email" placeholder="Enter your Email" required>
+
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<section class="offer">
+    <h2>Flat 50% OFF</h2>
+</section>
+
+<footer>
+    <p>© 2026 MakeHub Beauty</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,312 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a {
+    margin: 10px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: deeppink;
+}
+
+/* HERO SECTION */
+.hero {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+    color: white;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    animation: slideBg 12s infinite;
+}
+
+/* DARK OVERLAY */
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    top: 0;
+    left: 0;
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+}
+
+/* BACKGROUND ANIMATION */
+@keyframes slideBg {
+    0% {
+        background-image: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9');
+    }
+    33% {
+        background-image: url('https://images.unsplash.com/photo-1763303775599-08d20753a9ec');
+    }
+    66% {
+        background-image: url('https://images.unsplash.com/photo-1500840216050-6ffa99d75160');
+    }
+    100% {
+        background-image: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9');
+    }
+}
+
+/* Categories */
+.categories {
+    text-align: center;
+    padding: 40px;
+}
+
+/* Category Buttons */
+.box {
+    display: inline-block;
+    padding: 15px 25px;
+    margin: 10px;
+    background: pink;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.box:hover {
+    background: deeppink;
+    transform: scale(1.1);
+}
+
+/* Hide radio buttons */
+input[type="radio"] {
+    display: none;
+}
+
+/* Content Box */
+.content-box {
+    display: none;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Show content */
+#makeupBtn:checked ~ .content .makeup {
+    display: block;
+}
+
+#skincareBtn:checked ~ .content .skincare {
+    display: block;
+}
+
+#haircareBtn:checked ~ .content .haircare {
+    display: block;
+}
+
+/* PRODUCTS GRID */
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* PRODUCT CARD */
+.card {
+    width: 170px;
+    background: white;
+    border-radius: 12px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.card img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* PRODUCT NAME */
+.card p {
+    margin: 8px 0 5px;
+    font-weight: bold;
+}
+
+/* PRICE */
+.card h4 {
+    color: deeppink;
+    margin: 5px 0;
+}
+
+/* HOVER EFFECT */
+.card:hover {
+    transform: scale(1.1);
+}
+
+/* Offer */
+.offer {
+    background: lightpink;
+    text-align: center;
+    padding: 40px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .hero {
+        padding-left: 20px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+/* PRODUCTS PAGE HEADING */
+.categories h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* PRODUCTS GRID IMPROVEMENT */
+.products {
+    margin-top: 20px;
+}
+
+/* CARD TEXT ALIGN */
+.card p {
+    font-size: 14px;
+}
+
+/* CONTACT PAGE STYLE */
+.content-box {
+    text-align: center;
+    font-size: 18px;
+    line-height: 2;
+    background: #fff0f5;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+    margin: 30px auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* CONTACT TEXT */
+.content-box p {
+    margin: 10px 0;
+}
+/* PRODUCTS PAGE BACKGROUND */
+.products-page {
+    animation: productBg 12s infinite;
+    background-size: cover;
+    background-position: center;
+}
+
+/* CONTACT PAGE BACKGROUND */
+.contact-page {
+    animation: contactBg 12s infinite;
+    background-size: cover;
+    background-position: center;
+}
+
+/* PRODUCTS BG IMAGES */
+@keyframes productBg {
+    0% {
+        background-image: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9');
+    }
+    33% {
+        background-image: url('https://images.unsplash.com/photo-1596462502278-27bfdc403348');
+    }
+    66% {
+        background-image: url('https://images.unsplash.com/photo-1500840216050-6ffa99d75160');
+    }
+    100% {
+        background-image: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9');
+    }
+}
+
+/* CONTACT BG IMAGES */
+@keyframes contactBg {
+    0% {
+        background-image: url('https://img.freepik.com/free-photo/collage-portrait-with-natural-elements_23-2151907629.jpg?semt=ais_hybrid&w=740&q=80');
+    }
+    50% {
+        background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLmFFQyxQM9jmvvcbK-w1INUkSBNYrqUpOgA&s');
+    }
+    100% {
+        background-image: url('https://media.glamourmagazine.co.uk/photos/6138938a8cb9467036e0e65d/16:9/w_2560%2Cc_limit/gettyimages-942952390_sf.jpg');
+    }
+}
+
+/* LOGIN SECTION */
+.login {
+    text-align: center;
+    padding: 40px;
+    background: #fff0f5;
+}
+
+.login h2 {
+    margin-bottom: 20px;
+}
+
+/* FORM */
+.login form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* INPUTS */
+.login input {
+    width: 250px;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+/* BUTTON */
+.login button {
+    padding: 10px 20px;
+    background: deeppink;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login button:hover {
+    background: black;
+}
